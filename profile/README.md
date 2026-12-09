@@ -1,31 +1,35 @@
 # VoxErase
 
-**Studio Humanization, Broadcast LUFS/ACX Mastering & Forensic Detection for AI Voice, 4K MP4 Video & 48kHz Music.**
-
-[Website](https://voxerase.com/) · [Free On-Device Browser Tools](https://voxerase.com/tools/) · [2026 Audio Detection Benchmarks](https://voxerase.com/research/2026-ai-audio-detection-benchmarks/) · [Open-Source Header Inspector CLI](https://github.com/VoxErase/ai-audio-header-inspector) · [Support](https://voxerase.com/support/)
+**Studio Humanization, Broadcast LUFS/ACX Mastering & Forensic Detection for AI Voice, 4K MP4 Video & 48kHz Music** — [https://voxerase.com](https://voxerase.com/)
 
 ---
 
-## What VoxErase Builds
+## VoxErase Cloud Studios — Clean, Master & Detect AI Audio (Try Free · No Card)
 
-Creators, independent musicians, audiobook narrators, and media teams run into two opposite failures in 2026:
-1. **Unmastered AI & hybrid workflows** (ElevenLabs, OpenAI TTS, NotebookLM, Suno, Udio, CapCut) ship with embedded C2PA/JUMBF provenance tags, `24 kHz` spectral shelves, `-∞ dBFS` dead-zero pauses, or out-of-spec loudness that trigger YouTube, TikTok, Spotify/DistroKid, and Audible ACX rejections.
-2. **Real human creators** using aggressive OBS, Premiere, or DaVinci noise gates routinely suffer false-positive AI flags when hard gate drops create mathematical `0.0000` digital silence between words.
+| Cloud Studio | What It Delivers | Launch Studio |
+| :--- | :--- | :--- |
+| **1. Voiceover & 4K MP4 Video Cleaning Studio** | Humanizes ElevenLabs, OpenAI TTS, Fish Audio & CapCut voiceovers and stream-copies `1080p/4K .MP4 / .MOV` video with `0` re-encoding loss & `1.0000x` lip-sync lock. | [Voice Humanizer](https://voxerase.com/voice-humanizer/) · [4K MP4 Voice Cleaner](https://voxerase.com/mp4-ai-voice-cleaner/) |
+| **2. 48kHz / 24-Bit AI Music Mastering Studio** | Clears high-frequency metallic shimmer, post-2-minute muffle & generator tags on Suno / Udio tracks (`-14.0 LUFS` true-stereo + `0.00 st` Exact-Key DAW mode). | [AI Music Mastering Studio](https://voxerase.com/ai-music-humanizer/) |
+| **3. 6-Vector AI Voice, Song & Scam Detection Studio** | Multi-band forensic detector for speech, stereo music, `.MP4` videos & WhatsApp/voicemail scam clips (`< 8%` false-positive guard on real studio mics). | [AI Voice Detector](https://voxerase.com/ai-voice-detector/) · [AI Music Detector](https://voxerase.com/ai-music-detector/) |
+| **4. 6-of-6 Audible / ACX Audiobook Mastering** | Exports compliant `44.1 kHz · 192 kbps True-CBR MP3` chapters (`-20.2 dB RMS`, `≤ -3.2 dB` peak, natural room air & head/tail padding). | [Audible / ACX Mastering](https://voxerase.com/acx-audiobook-mastering/) |
 
-**[VoxErase V2](https://voxerase.com/)** brings all three studio workflows under one roof—with a **free no-card trial** (3 Voice/Video + 3 AI Music exports + 3 daily 6-vector scans) and **24-hour ephemeral vault privacy (zero AI training on user files)**:
-
-- **Voice & 4K MP4 Video Studio:** Humanizes voiceovers while stream-copying original 1080p/4K `.MP4`/`.MOV`/`.WebM` video frames with zero re-encoding loss and `1.0000x` lip-sync lock.
-- **48kHz / 24-Bit AI Music Mastering:** Clears high-frequency shimmer and delivers `-14.0 LUFS / -1.0 dBTP` true-stereo masters with optional Exact-Key (`0.00` semitone) lock for DAW stems.
-- **6-of-6 Audible ACX Chapter Mastering:** Automates exact `44.1 kHz · 192 kbps True-CBR MP3` chapters (`-20.2 dB RMS`, `≤ -3.2 dB Peak`, continuous studio room air, `0.75s` head / `2.0s` tail).
-- **6-Vector AI & Scam Audio Detector:** Audits voiceovers, songs, WhatsApp voice notes, and MP4 videos with shareable `/verify/` SHA-256 verification pages.
+> **Free No-Card Studio Trial:** Test 3 Voice/Video exports + 3 AI Music exports + 3 daily 6-vector forensic scans free at **[voxerase.com](https://voxerase.com/)** with 24-hour ephemeral vault privacy (`0` AI training on creator files).
 
 ---
 
-## 5 Free Zero-Signup On-Device Browser Diagnostic Tools
+## Why Creators & Teams Use VoxErase
 
-Every tool below runs **100% locally in your browser** (`$0` cloud upload, zero login, files never leave your device):
+Creators, independent musicians, audiobook narrators, and media teams run into two opposite delivery failures in 2026:
+1. **Unmastered AI & hybrid exports** (ElevenLabs, OpenAI TTS, Fish Audio, NotebookLM, Suno, Udio, CapCut) often carry embedded C2PA/JUMBF provenance tags, `24 kHz` spectral shelves, `-∞ dBFS` dead-zero pauses, or out-of-spec loudness that trigger YouTube, TikTok, Spotify/DistroKid, and Audible ACX rejections.
+2. **Real human recordings** processed through aggressive OBS, Premiere, or DaVinci noise gates suffer false-positive AI flags when abrupt gate drops produce mathematical `0.0000` digital silence between words.
 
-| Tool | What It Measures Locally | Direct Link |
+---
+
+## 5 Free Zero-Signup On-Device Browser Diagnostic Tools (Pre-Upload Checkers)
+
+Every pre-upload checker below runs **100% locally in your browser** (`$0` cloud upload, zero login, files never leave your device):
+
+| Pre-Upload Browser Checker | What It Measures Locally | Direct Link |
 | :--- | :--- | :--- |
 | **All 5 Free Checkers Hub** | Drop once, inspect across all 5 diagnostic engines | [voxerase.com/tools/](https://voxerase.com/tools/) |
 | **C2PA & AI Metadata Inspector** | RIFF/WAVE, MP3/ID3, FLAC & MP4 `jumb`/`c2pa` provenance boxes, `Lavf`/`LAME` tags & X.509 signers | [voxerase.com/tools/c2pa-metadata-inspector/](https://voxerase.com/tools/c2pa-metadata-inspector/) |
@@ -38,7 +42,7 @@ Every tool below runs **100% locally in your browser** (`$0` cloud upload, zero 
 
 ## Open Benchmarks & CLI Tools
 
-- **[`VoxErase/ai-audio-header-inspector`](https://github.com/VoxErase/ai-audio-header-inspector):** Zero-dependency Node.js CLI to inspect local `.MP3`, `.WAV`, `.FLAC`, and `.MP4`/`.M4A` files for C2PA JUMBF boxes, `Lavf`/`LAME` encoder tags, True-CBR vs. VBR framing, and hidden `24 kHz` sample-rate shelves.
+- **[`VoxErase/ai-audio-header-inspector`](https://github.com/VoxErase/ai-audio-header-inspector) (`npx ai-audio-header-inspector`):** Zero-dependency Node.js CLI to inspect local `.MP3`, `.WAV`, `.FLAC`, and `.MP4`/`.M4A` files for C2PA JUMBF boxes, `Lavf`/`LAME` encoder tags, True-CBR vs. VBR framing, and hidden `24 kHz` sample-rate shelves.
 - **[2026 AI Audio Detection, Metadata & False-Positive Benchmarks](https://voxerase.com/research/2026-ai-audio-detection-benchmarks/):** Reproducible methodology and platform-level findings across YouTube, TikTok, Spotify/DistroKid, and Audible ACX.
 
 ---
